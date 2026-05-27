@@ -1,0 +1,133 @@
+# Smart Room Monitoring IoT System Using ESP32 and Web Dashboard
+
+## Student Information
+
+| Field | Information |
+|---|---|
+| Student Name | Abiya Siby |
+| Course | Course Project 1 |
+| Submission Type | Project Proposal |
+| Submission Date | 31 March 2026 |
+
+---
+
+## 1. Introduction
+
+The purpose of this project is to develop a small Internet of Things (IoT) system capable of monitoring room environmental conditions in real time.
+
+The system uses an ESP32 microcontroller together with a DHT22 temperature and humidity sensor. Sensor data is collected continuously and transmitted to a cloud database using Firebase. A web dashboard hosted on GitHub Pages displays the collected data in real time.
+
+This project combines hardware, embedded programming, cloud communication, and web development into one integrated system.
+
+---
+
+## 2. Project Objectives
+
+- Design and implement a functional IoT monitoring system  
+- Collect temperature and humidity data using sensors  
+- Transmit sensor data to a cloud platform  
+- Create a responsive web dashboard for data visualization  
+- Gain practical experience with IoT technologies  
+- Document the development process using GitHub  
+
+---
+
+## 3. Research Question
+
+How can a low-cost IoT system using ESP32 and cloud technologies be implemented for real-time environmental monitoring?
+
+---
+
+## 4. Project Description
+
+The system consists of both hardware and software components.
+
+### Hardware Components
+- ESP32 microcontroller  
+- DHT22 temperature and humidity sensor  
+- Breadboard and jumper wires  
+- USB power connection  
+
+### Software Components
+- Arduino IDE for embedded programming  
+- Firebase for cloud database storage  
+- HTML, CSS, and JavaScript for the web dashboard  
+- GitHub for version control  
+- GitHub Pages for hosting the website  
+
+The ESP32 reads environmental data from the sensor and sends it to Firebase via Wi-Fi. The dashboard retrieves the data from Firebase and displays live readings.
+
+---
+
+## 5. Planned Features
+
+- Real-time temperature monitoring  
+- Real-time humidity monitoring  
+- Automatic data updates  
+- Cloud database integration  
+- Responsive web dashboard  
+- Warning alert for high temperature values  
+- Historical data display  
+
+---
+
+## 6. Technologies Used
+
+- ESP32 (Microcontroller)  
+- DHT22 (Sensor)  
+- Firebase (Cloud Database)  
+- Arduino IDE (Programming)  
+- HTML, CSS, JavaScript (Frontend)  
+- GitHub (Version Control)  
+- GitHub Pages (Hosting)  
+
+---
+
+## 7. Implementation Plan
+
+| Phase | Task |
+|---|---|
+| Phase 1 | Research IoT systems and required technologies |
+| Phase 2 | Configure ESP32 and sensor hardware |
+| Phase 3 | Develop embedded software for data collection |
+| Phase 4 | Configure Firebase cloud communication |
+| Phase 5 | Develop web dashboard |
+| Phase 6 | Testing and debugging |
+| Phase 7 | Documentation and presentation |
+
+---
+
+## 8. Risks and Challenges
+
+| Risk | Solution |
+|---|---|
+| Hardware connection problems | Circuit testing and debugging |
+| Sensor instability | Add software filtering and delays |
+| Firebase configuration issues | Follow official documentation |
+| Internet connectivity problems | Use temporary local storage |
+| Time management issues | Follow weekly milestones |
+
+---
+
+## 9. Expected Results
+
+A fully functional IoT prototype capable of monitoring room conditions and displaying environmental data through a live web interface.
+
+### Final System Features:
+- Sensor integration working correctly  
+- Real-time cloud communication  
+- Functional web dashboard  
+- Clean documentation on GitHub  
+- Proper project structure  
+
+---
+
+## 10. Conclusion
+
+This project provides practical experience in IoT development, embedded systems, cloud integration, and web technologies.
+
+The system demonstrates how hardware and software can be integrated into a real-time monitoring solution using modern cloud tools and web deployment.
+
+---
+
+## 11. Project Structure (Recommended)
